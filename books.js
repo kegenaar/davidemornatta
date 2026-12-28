@@ -14,4 +14,5 @@ const books = [
   { title: "L'incolore Tazaki Tsukuru", author: "Haruki Murakami" },
   { title: "A sud del confine, a ovest del sole", author: "Haruki Murakami" },
   { title: "A Dictionary of Color Combinations", author: "Sanzo Wada" },
+  { title: "Solaris", author: "Stanisław Lem" },
 ];
